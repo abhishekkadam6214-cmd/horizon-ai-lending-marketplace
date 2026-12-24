@@ -1,0 +1,6 @@
+{
+  "name": "Horizon – AI Lending Marketplace",
+  "description": "Smart MSME lending marketplace connecting Shree Ganesh Polymers and credit officers with permission-aware financial analytics and Gemini AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
